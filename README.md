@@ -1,15 +1,15 @@
-# recrawl
+# rickroll
 
 Dépôt dédié à l’hébergement du fichier `rickroll.mp4` via GitHub Pages.
 
 ## URL directe de la vidéo
 
-https://nicolastizio-co.github.io/recrawl/rickroll.mp4
+https://nicolastizio-co.github.io/rickroll/rickroll.mp4
 
 Cette URL sert directement le fichier MP4 et peut être utilisée dans un lecteur vidéo ou une intégration HTML :
 
 ```html
-<video controls playsinline src="https://nicolastizio-co.github.io/recrawl/rickroll.mp4"></video>
+<video controls playsinline src="https://nicolastizio-co.github.io/rickroll/rickroll.mp4"></video>
 ```
 
 ## Publication
